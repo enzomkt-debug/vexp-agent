@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/comercio-digital-no-brasil-preve-faturamento-de-r-2925-bi-neste-ano.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/dolar-despenca-mas-bolsa-perde-folego-apos-rali-por-trabuco-na-fazenda.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/tendencias-de-compras-de-fim-de-ano-tiktok-shop-busca-com-ia-e-anuncios-de-celeb.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/produto-nao-recebido-e-atraso-na-entrega-lideram-ocorrencias-na-black-friday.html</loc>
+    <lastmod>2026-11-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/exclusivo-cnbc-presidente-da-shopify-afirma-que-inteligencia-artificial-esta-tor.html</loc>
