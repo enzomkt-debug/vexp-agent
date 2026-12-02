@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/magazine-luiza-tem-o-melhor-mes-de-sua-historia-na-bolsa.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/natura-e-avon-crescem-74-no-tiktok-shop-e-transformam-compra-em-conversa.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/os-funcionarios-sao-os-melhores-embaixadores-de-marca-do-varejo.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/hinode-prepara-expansao-de-lojas-fisicas-e-integra-vendas-a-consultores-apos-pro.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/magalu-mglu3-acao-sobe-quase-15-na-sessao-e-fecha-com-salto-de-130-em-novembro.html</loc>
