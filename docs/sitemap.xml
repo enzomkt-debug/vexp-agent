@@ -2,15 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/grupo-dolly-entra-com-pedido-de-recuperacao-extrajudicial.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/a-invasao-de-contas-e-o-novo-checkout-e-poucos-e-commerces-estao-olhando-para-el.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/bauducco-aposta-em-formato-hibrido-e-reune-loja-e-cafeteria-em-santo-andre.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/btg-projeta-crescimento-zero-para-o-comercio-em-2027.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/mercado-pago-obtem-licenca-de-banco-na-argentina-e-mira-salarios-e-aposentadoria.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/magazine-luiza-tem-o-melhor-mes-de-sua-historia-na-bolsa.html</loc>
