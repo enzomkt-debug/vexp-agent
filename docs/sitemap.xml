@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/preferencia-por-marketplaces-cai-de-74-para-64-enquanto-confianca-em-sites-ofici.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/mercado-de-bebidas-premium-deve-movimentar-quase-us-1-trilhao-ate-2031.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/shein-guarulhos-concentra-uma-das-principais-estruturas-logisticas-da-varejista.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/magalu-integra-plataforma-de-vendas-ao-muse-e-aposta-em-comercio-com-ia.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/natal-2026-marketplaces-devem-registrar-mais-pedidos-mas-com-menor-valor-medio-p.html</loc>
