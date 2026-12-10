@@ -2,15 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/como-as-buscas-por-ia-mudam-o-e-commerce.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/agu-quer-r-30-milhoes-de-influenciadores-que-divulgaram-bets.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/lojas-mm-aposta-em-forca-regional-para-competir-com-gigantes-do-e-commerce.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/quase-70-das-industrias-planejam-reajustar-precos-de-venda-nos-proximos-tres-mes.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/renner-estreia-em-outlets-e-prepara-abertura-de-20-lojas-em-dezembro.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/shein-lanca-campanha-de-1212-e-liquidacao-de-fim-de-ano.html</loc>
