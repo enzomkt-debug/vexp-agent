@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/nem-o-natal-salva-varejo-paulistano-deve-registrar-queda-de-99-nas-vendas.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/pink-cheeks-inaugura-primeiro-ponto-fisico-em-shopping-da-zona-sul-de-sao-paulo.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/cni-oito-em-cada-dez-empresas-querem-adiamento-da-reforma-tributaria.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/temu-e-correios-firmam-acordo-para-ampliar-operacoes-logisticas-no-brasil.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/walter-porto-tiktok-shop-vira-ponto-de-venda-de-livros-cobicado-por-editoras.html</loc>
