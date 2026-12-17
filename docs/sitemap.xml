@@ -2,15 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/comissao-aprova-projeto-que-proibe-taxa-rosa-pratica-de-cobrar-mais-caro-produto.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/pix-ja-responde-por-40-das-compras-online-no-brasil.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/marcelo-pimentel-renuncia-ao-cargo-de-ceo-da-pernambucanas-ernane-abrahao-assume.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/cade-aprova-compra-da-medley-pelo-grupo-ems-por-r-315-bilhoes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/tiktok-shop-ja-tem-gmv-anualizado-de-r-35-bilhoes-em-saude-e-beleza-estima-itau.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/americanas-amer3-faz-acordo-com-receita-sobre-divida-de-r-75-bilhoes.html</loc>
