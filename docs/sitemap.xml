@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/fim-da-taxa-das-blusinhas-impulsiona-shein-e-shopee-no-brasil-pedidos-crescem-64.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/shopee-lanca-assinatura-com-youtube-premium-por-r-1990-mensais.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/agentes-de-ia-ja-entram-na-compra-de-73-dos-brasileiros.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/gigante-dos-supermercados-com-310-lojas-tera-cestas-por-r-4590-e-ate-triciclos-e.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/o-titulo-ja-esta-em-portugues-do-brasil-portanto-devolvo-o-exatamente-igual-turi.html</loc>
