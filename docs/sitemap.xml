@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/magalu-alonga-divida-de-r-2-bi-com-bb-e-mira-maior-share-no-varejo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/redes-sociais-lideram-insercoes-promocionais-do-varejo-tabloides-avancam-388.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/magazine-luiza-mglu3-renegocia-divida-de-r-2-bilhoes-e-adia-vencimento.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/projecao-para-2027-aponta-recorde-de-r-365-bilhoes-no-e-commerce-e-busca-por-van.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/assinatura-de-ia-vale-a-pena-como-calcular-o-retorno-antes-de-pagar-pela-versao.html</loc>
