@@ -2,15 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/toys-r-us-volta-a-manhattan-com-loja-na-estacao-grand-central.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/chatgpt-ads-entra-na-conta-do-marketing-de-aplicativos-que-soma-us-142-bi.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/foodservice-cresce-34-em-novembro-mas-registra-queda-real-de-27-nas-vendas.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/por-que-a-geracao-do-spotify-esta-comprando-cds.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/mercado-livre-reduz-comissao-de-afiliados-e-pode-poupar-ate-us-100-milhoes-em-20.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/bancos-abrem-no-dia-25-de-dezembro-veja-como-fica-o-pix-no-natal.html</loc>
