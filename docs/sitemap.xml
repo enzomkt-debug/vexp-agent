@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/celular-ate-r-3-mil-o-que-comparar-antes-de-escolher.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/natal-2026-vendas-online-sobem-235-e-chegam-a-r-896-bilhoes-na-semana-antes-da-f.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/netshoes-lanca-colecao-licenciada-da-sao-silvestre-e-tera-loja-na-expo.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/visa-gasto-no-e-commerce-do-brasil-sobe-212-nas-festas.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/toys-r-us-volta-a-manhattan-com-loja-na-estacao-grand-central.html</loc>
