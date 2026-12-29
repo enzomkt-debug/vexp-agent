@@ -2,15 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/ibovespa-supera-ataque-dos-eua-a-cuba-e-fecha-em-leve-alta-com-ajuda-do-magazine.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/exclusivo-chinesa-jd-negocia-compra-de-participacao-minoritaria-no-magalu-dizem.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/vendas-do-e-commerce-devem-crescer-145-em-dezembro-e-atingir-r-398-bilhoes.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/tiktok-shop-chega-a-227-mil-lojistas-no-brasil-e-agita-marketplaces.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/na-disputa-pelos-mais-ricos-mastercard-quer-vender-acesso-nao-apenas-cartoes.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/turismo-brasileiro-deve-registrar-faturamento-recorde-na-alta-temporada-2627.html</loc>
