@@ -2,15 +2,45 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/a-era-do-recommerce-e-commerce-de-revenda-impulsiona-o-crescimento-do-varejo-dig.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/gpa-fecha-acordo-que-preve-desconto-de-76-em-dividas-federais-de-r-103-bi.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/marinho-cenario-externo-e-tarifaco-dos-eua-afetaram-emprego-no-brasil.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/reforma-tributaria-no-varejo-alimentar-entre-a-simplificacao-prometida-e-a-compl.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/luigi-bertolli-prepara-volta-em-2027-com-aposta-em-basicos-e-precos-acessiveis.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/the-coffee-amplia-menu-sazonal-com-bebida-a-base-de-matcha-e-coco.html</loc>
