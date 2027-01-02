@@ -2,15 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://vendaexponencial.com.br/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigo.html</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <changefreq>never</changefreq>
     <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/varejistas-devem-moderar-expansao-em-2027-veja-analise-de-assai-renner-rd-e-viva.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/nrf-2027-abre-programacao-com-ceo-mundial-da-amazon-stores-para-debater-ia-no-va.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/juros-inadimplencia-e-reforma-tributaria-o-brasil-de-2027-na-visao-do-financial.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vendaexponencial.com.br/artigos/remessas-internacionais-crescem-738-na-media-mensal-apos-fim-da-taxa-das-blusinh.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>never</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://vendaexponencial.com.br/artigos/anvisa-libera-detergentes-e-desinfetantes-ype-fabricados-em-2025.html</loc>
